@@ -1,32 +1,5 @@
 [
   {
-    "uid": "f0f779000a72",
-    "name": "中国社融 / 新增信贷 / M2(11月)",
-    "category": "macro",
-    "region": "CN",
-    "datetime": "2026-12-12T16:00:00+08:00",
-    "tz": "Asia/Shanghai",
-    "all_day": false,
-    "window": "预计 12月9-15日 公布",
-    "importance": 4,
-    "prev": "",
-    "forecast": "",
-    "actual": "",
-    "sectors": [
-      "银行",
-      "非银金融",
-      "地产",
-      "基建"
-    ],
-    "note": "央行不预告具体时点，通常在每月 9-15 日盘后突发公布，是判断宽信用节奏的核心。",
-    "source": "rule:cn_credit",
-    "source_url": "http://www.pbc.gov.cn/diaochatongjisi/",
-    "confidence": "medium",
-    "tags": [
-      "cn_credit"
-    ]
-  },
-  {
     "uid": "c553e185864d",
     "name": "美国 CPI 消费者物价指数(11月)",
     "category": "macro",
@@ -700,6 +673,61 @@
     "confidence": "medium",
     "tags": [
       "us_treasury_refunding"
+    ]
+  },
+  {
+    "uid": "503c0fd99950",
+    "name": "中国社融 / 新增信贷 / M2(12月)",
+    "category": "macro",
+    "region": "CN",
+    "datetime": "2027-01-12T16:00:00+08:00",
+    "tz": "Asia/Shanghai",
+    "all_day": false,
+    "window": "预计 1月9-15日 公布",
+    "importance": 4,
+    "prev": "",
+    "forecast": "",
+    "actual": "",
+    "sectors": [
+      "银行",
+      "非银金融",
+      "地产",
+      "基建"
+    ],
+    "note": "央行不预告具体时点，通常在每月 9-15 日盘后突发公布，是判断宽信用节奏的核心。",
+    "source": "rule:cn_credit",
+    "source_url": "http://www.pbc.gov.cn/diaochatongjisi/",
+    "confidence": "medium",
+    "tags": [
+      "cn_credit"
+    ]
+  },
+  {
+    "uid": "e85e015d9b6e",
+    "name": "美国 CPI 消费者物价指数(12月)",
+    "category": "macro",
+    "region": "US",
+    "datetime": "2027-01-12T08:30:00-05:00",
+    "tz": "America/New_York",
+    "all_day": false,
+    "window": "预计 1月10-14日 公布",
+    "importance": 5,
+    "prev": "",
+    "forecast": "",
+    "actual": "",
+    "sectors": [
+      "贵金属",
+      "美股",
+      "美债",
+      "原油",
+      "美元指数"
+    ],
+    "note": "核心 CPI 环比是市场焦点；发布日通常为每月 10-14 日的工作日。",
+    "source": "rule:us_cpi",
+    "source_url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+    "confidence": "high",
+    "tags": [
+      "us_cpi"
     ]
   }
 ]
