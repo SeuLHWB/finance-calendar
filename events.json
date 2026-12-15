@@ -1,33 +1,5 @@
 [
   {
-    "uid": "c553e185864d",
-    "name": "美国 CPI 消费者物价指数(11月)",
-    "category": "macro",
-    "region": "US",
-    "datetime": "2026-12-14T08:30:00-05:00",
-    "tz": "America/New_York",
-    "all_day": false,
-    "window": "预计 12月10-14日 公布",
-    "importance": 5,
-    "prev": "",
-    "forecast": "",
-    "actual": "",
-    "sectors": [
-      "贵金属",
-      "美股",
-      "美债",
-      "原油",
-      "美元指数"
-    ],
-    "note": "核心 CPI 环比是市场焦点；发布日通常为每月 10-14 日的工作日。",
-    "source": "rule:us_cpi",
-    "source_url": "https://www.bls.gov/schedule/news_release/cpi.htm",
-    "confidence": "high",
-    "tags": [
-      "us_cpi"
-    ]
-  },
-  {
     "uid": "65a2bb03028a",
     "name": "美国 PPI 生产者物价指数(11月)",
     "category": "macro",
@@ -728,6 +700,58 @@
     "confidence": "high",
     "tags": [
       "us_cpi"
+    ]
+  },
+  {
+    "uid": "62cda51561a2",
+    "name": "美股财报季开启（大型银行打头阵）",
+    "category": "extra",
+    "region": "US",
+    "datetime": "2027-01-14T07:00:00-05:00",
+    "tz": "America/New_York",
+    "all_day": false,
+    "window": "预计 1月12-16日 公布",
+    "importance": 3,
+    "prev": "",
+    "forecast": "",
+    "actual": "",
+    "sectors": [
+      "美股银行",
+      "美股全市场"
+    ],
+    "note": "摩根大通/花旗/富国等率先发布，为财报季定调。",
+    "source": "rule:us_earnings_season",
+    "source_url": "",
+    "confidence": "medium",
+    "tags": [
+      "us_earnings_season"
+    ]
+  },
+  {
+    "uid": "72b57b72fd4c",
+    "name": "摩根大通（JPM）Q4财报 · 美股盘前",
+    "category": "earnings",
+    "region": "US",
+    "datetime": "2027-01-14T07:30:00-05:00",
+    "tz": "America/New_York",
+    "all_day": false,
+    "window": "预计 1/11 - 1/17，以公司公告为准",
+    "importance": 4,
+    "prev": "",
+    "forecast": "",
+    "actual": "",
+    "sectors": [
+      "金融",
+      "美股银行",
+      "全球金融"
+    ],
+    "note": "美股财报季首发，为整季定调",
+    "source": "earnings:JPM",
+    "source_url": "",
+    "confidence": "medium",
+    "tags": [
+      "金融",
+      "JPM"
     ]
   }
 ]
