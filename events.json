@@ -1,31 +1,5 @@
 [
   {
-    "uid": "65a2bb03028a",
-    "name": "美国 PPI 生产者物价指数(11月)",
-    "category": "macro",
-    "region": "US",
-    "datetime": "2026-12-15T08:30:00-05:00",
-    "tz": "America/New_York",
-    "all_day": false,
-    "window": "预计 12月12-17日 公布",
-    "importance": 4,
-    "prev": "",
-    "forecast": "",
-    "actual": "",
-    "sectors": [
-      "工业金属",
-      "化工",
-      "美债"
-    ],
-    "note": "通常在 CPI 后 1-3 天公布，可用于推算 PCE。",
-    "source": "rule:us_ppi",
-    "source_url": "https://www.bls.gov/schedule/news_release/ppi.htm",
-    "confidence": "high",
-    "tags": [
-      "us_ppi"
-    ]
-  },
-  {
     "uid": "25b1dd784f02",
     "name": "中国月度经济数据（工业增加值/固投/社零）(11月)",
     "category": "macro",
@@ -752,6 +726,88 @@
     "tags": [
       "金融",
       "JPM"
+    ]
+  },
+  {
+    "uid": "9d1a1362d601",
+    "name": "A股股指期货 / 期权交割日(1月)",
+    "category": "extra",
+    "region": "CN",
+    "datetime": "2027-01-15T15:00:00+08:00",
+    "tz": "Asia/Shanghai",
+    "all_day": false,
+    "window": "",
+    "importance": 3,
+    "prev": "",
+    "forecast": "",
+    "actual": "",
+    "sectors": [
+      "沪深300",
+      "中证500",
+      "中证1000",
+      "券商"
+    ],
+    "note": "IF/IH/IC/IM 与股指期权在每月第三个周五交割，尾盘常有『交割日效应』。",
+    "source": "rule:cn_index_futures_settle",
+    "source_url": "http://www.cffex.com.cn/",
+    "confidence": "high",
+    "tags": [
+      "cn_index_futures_settle"
+    ]
+  },
+  {
+    "uid": "a3866f3dbfc1",
+    "name": "台积电（TSM）Q4财报 · 美股盘前",
+    "category": "earnings",
+    "region": "US",
+    "datetime": "2027-01-15T07:30:00-05:00",
+    "tz": "America/New_York",
+    "all_day": false,
+    "window": "预计 1/12 - 1/18，以公司公告为准",
+    "importance": 5,
+    "prev": "",
+    "forecast": "",
+    "actual": "",
+    "sectors": [
+      "AI算力与半导体",
+      "半导体代工",
+      "先进封装",
+      "半导体设备",
+      "IC设计"
+    ],
+    "note": "法说会给出资本开支指引，直接决定全球半导体设备板块景气度",
+    "source": "earnings:TSM",
+    "source_url": "",
+    "confidence": "medium",
+    "tags": [
+      "AI算力与半导体",
+      "TSM"
+    ]
+  },
+  {
+    "uid": "a46f703c0316",
+    "name": "美国 PPI 生产者物价指数(12月)",
+    "category": "macro",
+    "region": "US",
+    "datetime": "2027-01-15T08:30:00-05:00",
+    "tz": "America/New_York",
+    "all_day": false,
+    "window": "预计 1月12-17日 公布",
+    "importance": 4,
+    "prev": "",
+    "forecast": "",
+    "actual": "",
+    "sectors": [
+      "工业金属",
+      "化工",
+      "美债"
+    ],
+    "note": "通常在 CPI 后 1-3 天公布，可用于推算 PCE。",
+    "source": "rule:us_ppi",
+    "source_url": "https://www.bls.gov/schedule/news_release/ppi.htm",
+    "confidence": "high",
+    "tags": [
+      "us_ppi"
     ]
   }
 ]
