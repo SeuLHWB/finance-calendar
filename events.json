@@ -649,5 +649,35 @@
     "tags": [
       "cn_mlf"
     ]
+  },
+  {
+    "uid": "6c4723a15aed",
+    "name": "美联储 FOMC 议息会议决议",
+    "category": "monetary",
+    "region": "US",
+    "datetime": "2027-01-27T14:00:00-05:00",
+    "tz": "America/New_York",
+    "all_day": false,
+    "window": "",
+    "importance": 5,
+    "prev": "",
+    "forecast": "",
+    "actual": "",
+    "sectors": [
+      "美股科技",
+      "贵金属",
+      "银行",
+      "地产",
+      "美债",
+      "港股",
+      "A股外资敏感板块"
+    ],
+    "note": "北京时间次日凌晨 02:00 公布利率决议，02:30 鲍威尔新闻发布会；3/6/9/12 月会议附带经济预测摘要(SEP)与点阵图，影响更大。",
+    "source": "rule:fomc_meeting",
+    "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+    "confidence": "high",
+    "tags": [
+      "fomc_meeting"
+    ]
   }
 ]
