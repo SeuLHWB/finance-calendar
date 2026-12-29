@@ -1,32 +1,5 @@
 [
   {
-    "uid": "c1aef8dfecf9",
-    "name": "美国 PCE 物价指数（美联储首选通胀指标）(11月)",
-    "category": "macro",
-    "region": "US",
-    "datetime": "2026-12-28T08:30:00-05:00",
-    "tz": "America/New_York",
-    "all_day": false,
-    "window": "预计 12月26-31日 公布",
-    "importance": 5,
-    "prev": "",
-    "forecast": "",
-    "actual": "",
-    "sectors": [
-      "贵金属",
-      "美股",
-      "美债",
-      "美元指数"
-    ],
-    "note": "月末公布，核心 PCE 同比是美联储 2% 通胀目标的锚。",
-    "source": "rule:us_pce",
-    "source_url": "https://www.bea.gov/news/schedule",
-    "confidence": "high",
-    "tags": [
-      "us_pce"
-    ]
-  },
-  {
     "uid": "53e6b99ddaa9",
     "name": "美联储 FOMC 会议纪要",
     "category": "monetary",
@@ -678,6 +651,145 @@
     "confidence": "high",
     "tags": [
       "fomc_meeting"
+    ]
+  },
+  {
+    "uid": "bd954b13cd99",
+    "name": "阿斯麦（ASML）Q4财报 · 美股盘前",
+    "category": "earnings",
+    "region": "US",
+    "datetime": "2027-01-28T07:30:00-05:00",
+    "tz": "America/New_York",
+    "all_day": false,
+    "window": "预计 1/25 - 1/31，以公司公告为准",
+    "importance": 4,
+    "prev": "",
+    "forecast": "",
+    "actual": "",
+    "sectors": [
+      "AI算力与半导体",
+      "半导体设备",
+      "光刻机"
+    ],
+    "note": "",
+    "source": "earnings:ASML",
+    "source_url": "",
+    "confidence": "medium",
+    "tags": [
+      "AI算力与半导体",
+      "ASML"
+    ]
+  },
+  {
+    "uid": "a50e52ea9d80",
+    "name": "美国 PCE 物价指数（美联储首选通胀指标）(12月)",
+    "category": "macro",
+    "region": "US",
+    "datetime": "2027-01-28T08:30:00-05:00",
+    "tz": "America/New_York",
+    "all_day": false,
+    "window": "预计 1月26-31日 公布",
+    "importance": 5,
+    "prev": "",
+    "forecast": "",
+    "actual": "",
+    "sectors": [
+      "贵金属",
+      "美股",
+      "美债",
+      "美元指数"
+    ],
+    "note": "月末公布，核心 PCE 同比是美联储 2% 通胀目标的锚。",
+    "source": "rule:us_pce",
+    "source_url": "https://www.bea.gov/news/schedule",
+    "confidence": "high",
+    "tags": [
+      "us_pce"
+    ]
+  },
+  {
+    "uid": "4729043192e2",
+    "name": "美国 GDP（初值/修正值/终值）(Q4GDP修正值)",
+    "category": "macro",
+    "region": "US",
+    "datetime": "2027-01-28T08:30:00-05:00",
+    "tz": "America/New_York",
+    "all_day": false,
+    "window": "",
+    "importance": 4,
+    "prev": "",
+    "forecast": "",
+    "actual": "",
+    "sectors": [
+      "美股",
+      "美债",
+      "原油",
+      "工业金属"
+    ],
+    "note": "每月最后一个周四附近发布上季度 GDP 的三次估算之一。",
+    "source": "rule:us_gdp",
+    "source_url": "https://www.bea.gov/news/schedule",
+    "confidence": "medium",
+    "tags": [
+      "us_gdp"
+    ]
+  },
+  {
+    "uid": "5c38eb50e132",
+    "name": "特斯拉（TSLA）Q4财报 · 盘后",
+    "category": "earnings",
+    "region": "US",
+    "datetime": "2027-01-28T16:20:00-05:00",
+    "tz": "America/New_York",
+    "all_day": false,
+    "window": "预计 1/24 - 2/1，以公司公告为准",
+    "importance": 5,
+    "prev": "",
+    "forecast": "",
+    "actual": "",
+    "sectors": [
+      "新能源与汽车",
+      "新能源车",
+      "锂电",
+      "汽车零部件",
+      "人形机器人",
+      "自动驾驶"
+    ],
+    "note": "另有每季度初的交付量快报（1/4/7/10 月 2 日前后），对产业链影响同样显著",
+    "source": "earnings:TSLA",
+    "source_url": "",
+    "confidence": "medium",
+    "tags": [
+      "新能源与汽车",
+      "TSLA"
+    ]
+  },
+  {
+    "uid": "cf12472121e1",
+    "name": "Meta（META）Q4财报 · 盘后",
+    "category": "earnings",
+    "region": "US",
+    "datetime": "2027-01-28T16:20:00-05:00",
+    "tz": "America/New_York",
+    "all_day": false,
+    "window": "预计 1/24 - 2/1，以公司公告为准",
+    "importance": 4,
+    "prev": "",
+    "forecast": "",
+    "actual": "",
+    "sectors": [
+      "软件与云计算",
+      "互联网广告",
+      "AI资本开支",
+      "VR/AR"
+    ],
+    "note": "",
+    "source": "earnings:META",
+    "source_url": "",
+    "confidence": "medium",
+    "tags": [
+      "软件与云计算",
+      "META"
     ]
   }
 ]
