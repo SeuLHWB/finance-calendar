@@ -791,5 +791,33 @@
       "软件与云计算",
       "META"
     ]
+  },
+  {
+    "uid": "6b8584b906ff",
+    "name": "微软（MSFT）Q4财报 · 盘后",
+    "category": "earnings",
+    "region": "US",
+    "datetime": "2027-01-29T16:20:00-05:00",
+    "tz": "America/New_York",
+    "all_day": false,
+    "window": "预计 1/25 - 2/2，以公司公告为准",
+    "importance": 5,
+    "prev": "",
+    "forecast": "",
+    "actual": "",
+    "sectors": [
+      "软件与云计算",
+      "云计算",
+      "AI应用",
+      "算力资本开支"
+    ],
+    "note": "Azure 增速与资本开支指引是算力链核心变量",
+    "source": "earnings:MSFT",
+    "source_url": "",
+    "confidence": "medium",
+    "tags": [
+      "软件与云计算",
+      "MSFT"
+    ]
   }
 ]
