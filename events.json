@@ -1,32 +1,5 @@
 [
   {
-    "uid": "53e6b99ddaa9",
-    "name": "美联储 FOMC 会议纪要",
-    "category": "monetary",
-    "region": "US",
-    "datetime": "2026-12-30T14:00:00-05:00",
-    "tz": "America/New_York",
-    "all_day": false,
-    "window": "",
-    "importance": 4,
-    "prev": "",
-    "forecast": "",
-    "actual": "",
-    "sectors": [
-      "美股",
-      "贵金属",
-      "美债",
-      "美元指数"
-    ],
-    "note": "会议结束后三周整公布，用于确认票委内部分歧。",
-    "source": "rule:fomc_minutes",
-    "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-    "confidence": "high",
-    "tags": [
-      "fomc_minutes"
-    ]
-  },
-  {
     "uid": "6dce64279c21",
     "name": "中国官方制造业/非制造业 PMI(12月)",
     "category": "macro",
@@ -818,6 +791,36 @@
     "tags": [
       "软件与云计算",
       "MSFT"
+    ]
+  },
+  {
+    "uid": "357a4507d8ea",
+    "name": "苹果（AAPL）Q4财报 · 盘后",
+    "category": "earnings",
+    "region": "US",
+    "datetime": "2027-01-29T16:20:00-05:00",
+    "tz": "America/New_York",
+    "all_day": false,
+    "window": "预计 1/26 - 2/3，以公司公告为准",
+    "importance": 5,
+    "prev": "",
+    "forecast": "",
+    "actual": "",
+    "sectors": [
+      "消费电子",
+      "苹果产业链",
+      "面板",
+      "声学",
+      "结构件",
+      "组装代工"
+    ],
+    "note": "同时关注每年 9 月上旬新品发布会，对产业链拉动大于财报本身",
+    "source": "earnings:AAPL",
+    "source_url": "",
+    "confidence": "medium",
+    "tags": [
+      "消费电子",
+      "AAPL"
     ]
   }
 ]
